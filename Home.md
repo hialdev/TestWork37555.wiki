@@ -1,4 +1,4 @@
-# This is Documentation of TestWork37555 Code
+# About TestWork37555 Project
 
 This task is based on what was presented by Tanzila Karieva, with the details of the task outlined below. However, I have restructured it into a more engaging format: creating a website to showcase the Campground products owned by FreshCamp (a fictional entity). FreshCamp is a Campground operator with locations in several countries across various cities. This application will utilize the [openweathermap.org](https://openweathermap.org/) API to provide weather condition information. Additionally, you will learn about folder structure, functionality, customization, and the user interface of the application.
 
